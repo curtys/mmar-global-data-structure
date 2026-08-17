@@ -18,8 +18,8 @@ export * from "./models/meta/Metamodel_roles.structure";
 export * from "./models/meta/Metamodel_rules.structure";
 export * from "./models/meta/Metamodel_scenetypes.structure";
 
-export * from "./models/meta/Metamodel_users.structure";
-export * from "./models/meta/Metamodel_usergroups.structure";
+// export * from "./models/meta/Metamodel_users.structure";
+// export * from "./models/meta/Metamodel_usergroups.structure";
 
 export * from "./models/meta/Metamodel_files.structure";
 
