@@ -1,3 +1,5 @@
+import "reflect-metadata";
+
 export * from "./models/instance/Instance_attributes.structure";
 export * from "./models/instance/Instance_classes.structure";
 export * from "./models/instance/Instance_ports.structure";
